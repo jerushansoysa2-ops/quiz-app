@@ -1,0 +1,126 @@
+{
+  "quizTitle": "General Knowledge Quiz",
+  "quizDescription": "Test your knowledge with these general questions",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the capital of France?",
+      "options": ["Berlin", "Madrid", "Paris", "Rome"],
+      "correct": 2,
+      "category": "Geography",
+      "explanation": "Paris is the capital and most populous city of France."
+    },
+    {
+      "id": 2,
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+      "correct": 1,
+      "category": "Astronomy",
+      "explanation": "Mars is often called the 'Red Planet' due to its reddish appearance."
+    },
+    {
+      "id": 3,
+      "question": "What is the largest mammal in the world?",
+      "options": ["African Elephant", "Blue Whale", "Giraffe", "Polar Bear"],
+      "correct": 1,
+      "category": "Biology",
+      "explanation": "The Blue Whale is the largest mammal, reaching lengths of up to 100 feet."
+    },
+    {
+      "id": 4,
+      "question": "Who painted the Mona Lisa?",
+      "options": ["Vincent van Gogh", "Leonardo da Vinci", "Pablo Picasso", "Michelangelo"],
+      "correct": 1,
+      "category": "Art",
+      "explanation": "The Mona Lisa was painted by Leonardo da Vinci in the 16th century."
+    },
+    {
+      "id": 5,
+      "question": "What is the chemical symbol for gold?",
+      "options": ["Go", "Gd", "Au", "Ag"],
+      "correct": 2,
+      "category": "Chemistry",
+      "explanation": "The chemical symbol for gold is Au, from the Latin word 'aurum'."
+    },
+    {
+      "id": 6,
+      "question": "Which programming language is known as the language of the web?",
+      "options": ["Python", "Java", "C++", "JavaScript"],
+      "correct": 3,
+      "category": "Computer Science",
+      "explanation": "JavaScript is the primary language for web development and runs in browsers."
+    },
+    {
+      "id": 7,
+      "question": "What is the tallest mountain in the world?",
+      "options": ["K2", "Kangchenjunga", "Mount Everest", "Makalu"],
+      "correct": 2,
+      "category": "Geography",
+      "explanation": "Mount Everest is the highest mountain above sea level at 8,848 meters."
+    },
+    {
+      "id": 8,
+      "question": "Who wrote 'Romeo and Juliet'?",
+      "options": ["Charles Dickens", "William Shakespeare", "Jane Austen", "Mark Twain"],
+      "correct": 1,
+      "category": "Literature",
+      "explanation": "William Shakespeare wrote the tragic play 'Romeo and Juliet'."
+    },
+    {
+      "id": 9,
+      "question": "What is the hardest natural substance on Earth?",
+      "options": ["Gold", "Iron", "Diamond", "Platinum"],
+      "correct": 2,
+      "category": "Science",
+      "explanation": "Diamond is the hardest known natural material on the Mohs scale."
+    },
+    {
+      "id": 10,
+      "question": "Which element is most abundant in the Earth's atmosphere?",
+      "options": ["Oxygen", "Hydrogen", "Carbon Dioxide", "Nitrogen"],
+      "correct": 3,
+      "category": "Science",
+      "explanation": "Nitrogen makes up about 78% of the Earth's atmosphere."
+    },
+    {
+      "id": 11,
+      "question": "What is the smallest country in the world?",
+      "options": ["Monaco", "Vatican City", "San Marino", "Liechtenstein"],
+      "correct": 1,
+      "category": "Geography",
+      "explanation": "Vatican City is the smallest country in the world by both area and population."
+    },
+    {
+      "id": 12,
+      "question": "Who developed the theory of relativity?",
+      "options": ["Isaac Newton", "Albert Einstein", "Stephen Hawking", "Galileo Galilei"],
+      "correct": 1,
+      "category": "Science",
+      "explanation": "Albert Einstein developed the theory of relativity which revolutionized our understanding of space, time, and gravity."
+    },
+    {
+      "id": 13,
+      "question": "What is the largest organ in the human body?",
+      "options": ["Liver", "Brain", "Skin", "Lungs"],
+      "correct": 2,
+      "category": "Biology",
+      "explanation": "The skin is the largest organ, covering the entire body and protecting internal organs."
+    },
+    {
+      "id": 14,
+      "question": "Which country invented pizza?",
+      "options": ["United States", "France", "Italy", "Greece"],
+      "correct": 2,
+      "category": "Food",
+      "explanation": "Pizza originated in Naples, Italy, as a simple flatbread with toppings."
+    },
+    {
+      "id": 15,
+      "question": "What does HTTP stand for?",
+      "options": ["HyperText Transfer Protocol", "High Traffic Transfer Protocol", "Hyper Transfer Text Protocol", "High Text Transfer Protocol"],
+      "correct": 0,
+      "category": "Computer Science",
+      "explanation": "HTTP stands for HyperText Transfer Protocol, the foundation of data communication on the World Wide Web."
+    }
+  ]
+}
